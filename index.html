@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Centro de privacidad | Oferta exclusiva Colombia</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at top, #243b55 0, #141824 45%, #05060a 100%);
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #fff;
+    }
+
+    .wrapper {
+      max-width: 460px;
+      width: 100%;
+      padding: 16px;
+    }
+
+    .card {
+      position: relative;
+      background: rgba(11, 15, 25, 0.96);
+      border-radius: 20px;
+      padding: 28px 26px 26px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(14px);
+      animation: fadeIn 0.4s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(18px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .badge {
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #9ca3af;
+      margin-bottom: 8px;
+    }
+
+    .title {
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: #d1d5db;
+      margin-bottom: 18px;
+    }
+
+    .highlight {
+      background: linear-gradient(90deg, rgba(34,197,94,0.12), rgba(34,197,94,0.02));
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 13px;
+      color: #bbf7d0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #22c55e;
+      box-shadow: 0 0 10px rgba(34, 197, 94, 0.8);
+    }
+
+    ul {
+      list-style: none;
+      margin-bottom: 20px;
+    }
+
+    li {
+      font-size: 13px;
+      color: #e5e7eb;
+      margin-bottom: 6px;
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+
+    li::before {
+      content: "•";
+      color: #22c55e;
+      font-size: 16px;
+      line-height: 1;
+      margin-top: -1px;
+    }
+
+    .legal {
+      font-size: 11px;
+      color: #9ca3af;
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+
+    .btn-primary {
+      width: 100%;
+      border: none;
+      border-radius: 999px;
+      padding: 13px 18px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: #fff;
+      box-shadow: 0 10px 30px rgba(22, 163, 74, 0.6);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 14px 40px rgba(22, 163, 74, 0.75);
+      filter: brightness(1.03);
+    }
+
+    .btn-secondary {
+      margin-top: 10px;
+      width: 100%;
+      border: none;
+      background: transparent;
+      color: #9ca3af;
+      font-size: 12px;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+
+    .close {
+      position: absolute;
+      right: 14px;
+      top: 12px;
+      border: none;
+      background: transparent;
+      color: #6b7280;
+      font-size: 18px;
+      cursor: pointer;
+      transition: transform 0.15s ease, color 0.15s ease;
+    }
+
+    .close:hover {
+      color: #e5e7eb;
+      transform: scale(1.08);
+    }
+
+    @media (max-width: 480px) {
+      .card {
+        padding: 22px 18px 20px;
+      }
+      .title { font-size: 19px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrapper">
+    <div class="card">
+      <button class="close" aria-label="Cerrar" onclick="goOffer()">×</button>
+
+      <div class="badge">Centro de privacidad · Colombia</div>
+
+      <div class="title">Antes de acceder a la oferta exclusiva…</div>
+
+      <div class="subtitle">
+        Necesitamos tu consentimiento para utilizar cookies y mostrarte la página oficial
+        con todos los detalles de la oferta disponible hoy en Colombia.
+      </div>
+
+      <div class="highlight">
+        <span class="dot"></span>
+        <span>
+          Oferta limitada: acceso preferente mientras haya existencias y líneas abiertas.
+        </span>
+      </div>
+
+      <ul>
+        <li>Mejoramos tu experiencia en la página oficial.</li>
+        <li>Mostramos contenido y precios adaptados a tu país.</li>
+        <li>Recordamos tu selección para futuras visitas seguras.</li>
+      </ul>
+
+      <p class="legal">
+        Al hacer clic en <strong>“Aceptar y ver la oferta”</strong> confirmas que has leído este aviso
+        y aceptas el uso de cookies según nuestra política. El producto anunciado es un suplemento
+        alimenticio y no reemplaza tratamientos médicos ni consultas profesionales.
+      </p>
+
+      <button class="btn-primary" onclick="goOffer()">
+        Aceptar y ver la oferta ahora
+      </button>
+
+      <button class="btn-secondary" onclick="goOffer()">
+        Prefiero no aceptar cookies, pero quiero continuar →
+      </button>
+    </div>
+  </div>
+
+  <script>
+    function goOffer() {
+      window.location.href =
+        "https://uh5adb6f8fuh.uewhbgfvds.cc/?target=-7EBNQCgQAAAfApAQDZ4IABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx";
+    }
+  </script>
+</body>
+</html>
